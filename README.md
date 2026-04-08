@@ -1,2 +1,9 @@
-# network-scanner-python
-# Network Scanner Python  Outil simple pour scanner un réseau local.  ## Fonctionnalités - Scan IP actives - Détection hostname  ## Utilisation python scanner.py
+Je suis technicien IT spécialisé en réseau et Python.
+
+Je peux :
+✔ Scanner réseau
+✔ Diagnostiquer problèmes Internet
+✔ Créer outils Python
+✔ Support informatique
+
+Travail rapide et professionnel.
